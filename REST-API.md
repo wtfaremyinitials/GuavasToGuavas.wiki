@@ -29,4 +29,12 @@ Example:
 1234
 ```
 
+**`GET /games/:id/status/`**
+
+Return a JSON object with the current status of the game.
+
+...
+
+**`GET`**
+
 
