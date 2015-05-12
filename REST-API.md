@@ -35,9 +35,9 @@ Return a JSON object with the current status of the game.
 
 *To be decided*
 
-**`POST /games/:id/select?id=:cid`**
+**`POST /games/:id/select?id=:cid&player=:pid`**
 
-Select the card to play this round, pass the card's id in the `id` query parameter. Return true.
+Select the card to play this round. Pass the card's id in the `id` query parameter, and your player ID in the `player` query parameter. Return true.
 
 ```
 true
