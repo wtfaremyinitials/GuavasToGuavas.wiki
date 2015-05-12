@@ -20,9 +20,9 @@ Example:
 ]
 ```
 
-**`POST /games/:id/join`**
+**`POST /games/:id/join?name=:name`**
 
-Join a game with the specified ID. Respond with a 4 digit player ID.
+Join a game with the specified ID, pass a display name for the player in the query parameter `name`.  Respond with a 4 digit player ID.
 
 Example:
 ```
@@ -33,19 +33,19 @@ Example:
 
 Return a JSON object with the current status of the game.
 
-...
+*To be decided*
 
 **`POST /games/:id/select?id=:cid`**
 
-Select the card to play this round. Return true.
+Select the card to play this round, pass the card's id in the `id` query parameter. Return true.
 
 ```
 true
 ```
 
-**`POST /games/:id/winner?id=:pid`**
+**`POST /games/:id/winner?id=:cid`**
 
-Select the winner of the round. Return true.
+Select the winner of the round, pass the winning card's id in the `id` query parameter. Return true.
 
 ```
 true
