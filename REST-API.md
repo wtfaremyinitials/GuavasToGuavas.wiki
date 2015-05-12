@@ -2,6 +2,7 @@
 
 Create a game, then respond with a the 4 digit game id.
 
+Example:
 ```
 7869
 ```
@@ -21,6 +22,11 @@ Example:
 
 **`POST /games/:id/join`**
 
-Join a game with the specified ID.
+Join a game with the specified ID. Respond with a 4 digit player ID.
+
+Example:
+```
+1234
+```
 
 
