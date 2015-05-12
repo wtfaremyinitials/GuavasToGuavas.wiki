@@ -7,7 +7,7 @@ Example:
 7869
 ```
 
-**`GET  /games/`**
+**`GET /games/`**
 
 Respond with an array of 4 digit game ids.
 
@@ -35,6 +35,18 @@ Return a JSON object with the current status of the game.
 
 ...
 
-**`GET`**
+**`POST /games/:id/select?id=:cid`**
 
+Select the card to play this round. Return true.
 
+```
+true
+```
+
+**`POST /games/:id/winner?id=:pid`**
+
+Select the winner of the round. Return true.
+
+```
+true
+```
