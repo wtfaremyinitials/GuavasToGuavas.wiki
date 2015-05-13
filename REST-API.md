@@ -29,7 +29,7 @@ Example:
 1234
 ```
 
-**`GET /games/:id/status`**
+**`GET /games/:id/status?player=:pid`**
 
 Get the current status of the game. Pass your player ID in the `player` query parameter. Return a JSON object with the current status of the game.
 
