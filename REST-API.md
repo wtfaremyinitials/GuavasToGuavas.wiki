@@ -29,11 +29,28 @@ Example:
 1234
 ```
 
-**`GET /games/:id/status/`**
+**`GET /games/:id/status`**
 
-Return a JSON object with the current status of the game.
+Get the current status of the game. Pass your player ID in the `player` query parameter. Return a JSON object with the current status of the game.
 
-*To be decided*
+```
+{
+    "players": [
+        { "id": 1234, "name": "Will", "score":  1337, "chooser": true   },
+        { "id": 9348, "name": "Brady", "score": 4,    "chooser": false  },
+        { "id": 9348, "name": "Marko", "score": 10,   "chooser": false  },
+    ],
+    "cards": [
+        3,
+        10,
+        4,
+        97,
+        16,
+        34,
+        9
+    ]    
+}
+```
 
 **`POST /games/:id/select?id=:cid&player=:pid`**
 
