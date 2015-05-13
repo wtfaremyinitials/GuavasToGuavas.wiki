@@ -36,7 +36,7 @@ Get the current status of the game. Pass your player ID in the `player` query pa
 ```
 {
     "players": [
-        { "id": 1234, "name": "Will", "score":  1337, "chooser": true   },
+        { "id": 1234, "name": "Will",  "score": 1337, "chooser": true   },
         { "id": 9348, "name": "Brady", "score": 4,    "chooser": false  },
         { "id": 9348, "name": "Marko", "score": 10,   "chooser": false  },
     ],
